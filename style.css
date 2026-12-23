@@ -24,3 +24,64 @@ header h3{
     gap: 7px;
 
 }
+.hero {
+max-width: 1100px;
+margin: 35px auto;
+padding: 30px 55px;
+background: #e5edf3;
+border-radius: 6px;
+
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 35px;
+}
+
+.hero-img {
+width: 50%;
+}
+
+.hero-img img {
+width: 100%;
+display: block;
+object-fit: contain;
+}
+
+.hero-text {
+width: 50%;
+}
+
+.subtitle {
+color: #27966a;
+font-size: 18px;
+margin-bottom: 8px;
+}
+
+.hero-text h1 {
+font-family: Georgia, serif;
+font-size: 45px;
+font-weight: 400;
+line-height: 1.05;
+color: #26343b;
+margin-bottom: 15px;
+}
+
+.description {
+font-size: 18px;
+line-height: 1.4;
+color: #444;
+margin-bottom: 15px;
+}
+
+.hero-text button {
+background: #16a05b;
+color: white;
+border: none;
+padding: 15px;
+font-size: 15px;
+border-radius: 3px;
+cursor: pointer;
+}
+.span{
+font-weight: 700;
+}
