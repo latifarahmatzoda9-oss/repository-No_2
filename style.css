@@ -319,3 +319,147 @@ font-weight: 700;
  cursor: pointer;
  margin: 0;
 }
+.footer {
+ margin: 60px auto 0;
+ padding: 40px 20px 20px;
+ background: #f8f9fa;
+ box-sizing: border-box;
+}
+.footer-content {
+ display: flex;
+ justify-content: space-between;
+ gap: 50px;
+ padding-bottom: 40px;
+}
+.footer-about {
+ width: 32%;
+}
+.footer-logo {
+ width: 100px;
+ height: auto;
+ display: block;
+ margin: 0 0 15px 83px;
+}
+.social-icons {
+ display: flex;
+ gap: 12px;
+ margin-bottom: 15px;
+ margin-left: 100px;
+}
+.social-icons a {
+ color: #26343b;
+ font-size: 17px;
+ text-decoration: none;
+ margin: 0px;
+}
+.footer-about p {
+ font-size: 12px;
+ line-height: 1.5;
+ color: #555;
+ max-width: 250px;
+}
+.footer-about p span{
+ font-weight: 700;
+}
+.footer-articles {
+ width: 33%;
+}
+.footer-articles h2,
+.footer-browse h2 {
+ font-size: 23px;
+ font-weight: 400;
+ color: #333;
+ margin-bottom: 12px;
+}
+.article-item {
+ display: flex;
+ align-items: center;
+ gap: 10px;
+ margin-bottom: 10px;
+}
+.article-item img {
+ width: 75px;
+ height: 55px;
+ object-fit: cover;
+ border-radius: 5px;
+ margin: 0;
+}
+.article-item p {
+ margin: 0;
+ padding: 0;
+ font-size: 11px;
+ color: #555;
+ line-height: 1.4;
+ text-align: left;
+}
+.footer-browse {
+ width: 33%;
+}
+.footer-search {
+ display: flex;
+ align-items: center;
+ width: 100%;
+ margin: 0 0 10px 0;
+ gap: 0;
+}
+.footer-search input {
+ width: 75%;
+ height: 34px;
+ padding: 8px;
+ margin: 0;
+ border: 1px solid #ccc;
+ outline: none;
+ box-sizing: border-box;
+}
+.footer-search button {
+ width: 25%;
+ height: 34px;
+ margin: 0;
+ background: #78949c;
+ color: white;
+ border: none;
+ font-size: 12px;
+}
+.footer-browse ul {
+ list-style: none;
+ padding: 0;
+}
+.footer-browse ul li {
+ margin-bottom: 5px;
+}
+.footer-browse ul li a {
+ text-decoration: none;
+ color: #555;
+ font-size: 11px;
+}
+.footer-browse ul li a:hover {
+ color: #16a05b;
+}
+.copyright {
+ border-top: 1px solid #aaa;
+ margin-top: 15px;
+ padding-top: 12px;
+ font-size: 11px;
+ color: #555;
+}
+.footer-bottom {
+ border-top: 1px solid #aaa;
+ padding-top: 15px;
+
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+}
+.footer-bottom div {
+ display: flex;
+ gap: 10px;
+}
+.footer-bottom a {
+ text-decoration: none;
+ font-size: 9px;
+ color: #555;
+}
+.footer-bottom p {
+ font-size: 9px;
+ color: #777;
+}
